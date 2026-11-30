@@ -1,289 +1,1236 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>MS Real Estate Expert</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:200,300,400,600,700,800,900&display=swap" rel="stylesheet">
+<head>
 
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
+<title>About Us | MS Real Estate Builders & Developers</title>
 
-    <link rel="stylesheet" href="css/aos.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="description" content="Learn about MS Real Estate Builders & Developers, our redevelopment experience, values and projects across Mumbai.">
 
-    <link rel="stylesheet" href="css/ionicons.min.css">
+<link href="https://fonts.googleapis.com/css?family=Nunito+Sans:200,300,400,600,700,800,900&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
-    <link rel="stylesheet" href="css/jquery.timepicker.css">
+<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="css/owl.carousel.min.css">
+<link rel="stylesheet" href="css/owl.theme.default.min.css">
+<link rel="stylesheet" href="css/magnific-popup.css">
+<link rel="stylesheet" href="css/aos.css">
+<link rel="stylesheet" href="css/ionicons.min.css">
+<link rel="stylesheet" href="css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="css/jquery.timepicker.css">
+<link rel="stylesheet" href="css/flaticon.css">
+<link rel="stylesheet" href="css/icomoon.css">
+<link rel="stylesheet" href="css/style.css">
 
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-  </head>
-  <body>
-    
-	  <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">MS Real Estate Expert</a>
-	      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
+<style>
 
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav ml-auto">
-	          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-	          <li class="nav-item active"><a href="about.html" class="nav-link">About</a></li>
-	          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
-	          <li class="nav-item"><a href="properties.html" class="nav-link">Properties</a></li>
-	           <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-    <!-- END nav -->
-    
-    <section class="hero-wrap hero-wrap-2 ftco-degree-bg js-fullheight" style="background-image: url('images/bg_1.jpg');" data-stellar-background-ratio="0.5">
-      <div class="overlay"></div>
-      <div class="container">
-        <div class="row no-gutters slider-text js-fullheight align-items-center justify-content-center">
-          <div class="col-md-9 ftco-animate pb-5 text-center">
-          	<p class="breadcrumbs"><span class="mr-2"><a href="index.html">Home <i class="ion-ios-arrow-forward"></i></a></span> <span>About us <i class="ion-ios-arrow-forward"></i></span></p>
-            <h1 class="mb-3 bread">About Us</h1>
-          </div>
-        </div>
-      </div>
-    </section>
+/* =====================================
+   MS REAL ESTATE - COMMON THEME
+===================================== */
 
-		<section class="ftco-section ftco-no-pb">
-			<div class="container">
-				<div class="row no-gutters">
-					<div class="col-md-6 p-md-5 img img-2 d-flex justify-content-center align-items-center" style="background-image: url(images/site2.jpg);">
-					</div>
-					<div class="col-md-6 wrap-about py-md-5 ftco-animate">
-	          <div class="heading-section p-md-5">
-	            <h2 class="mb-4">SAP Infra Developers & Builders </h2>
-             
+:root {
+    --ms-primary: #F96D00;
+    --ms-dark: #222222;
+    --ms-text: #666666;
+    --ms-light: #F8F9FA;
+    --ms-border: #E8E8E8;
+}
 
-	            <p>SAP Infra is a Mumbai-based real estate redevelopment company specializing in the reconstruction of old and structurally weak residential  buildings.  We  focus  on  delivering  safe,  modern homes/offices through a transparent and professionally managed redevelopment process. Our approach ensures society members feel   confident,   informed,   and   secure   throughout   the redevelopment journey. </p>
+body {
+    font-family: 'Nunito Sans', sans-serif;
+    color: var(--ms-text);
+}
 
-              <p>We  treat  redevelopment  as  a  partnership  rather  than  a transaction. Every project is planned with sensitivity towards residents/commercial  concerns,  realistic  timelines,  and responsible execution. Our objective is to create a smooth, stress-free  redevelopment  experience  while  delivering  a building that stands strong for decades. </p>
+h1, h2, h3, h4, h5, h6 {
+    color: var(--ms-dark);
+    font-weight: 700;
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+.subheading {
+    color: var(--ms-primary) !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.ftco-navbar-light {
+    background: transparent !important;
+}
+
+.ftco-navbar-light.scrolled {
+    background: #fff !important;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+.ftco-navbar-light .navbar-brand {
+    color: var(--ms-dark) !important;
+    font-weight: 900;
+}
+
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link {
+    color: var(--ms-dark) !important;
+    font-weight: 700;
+}
+
+.ftco-navbar-light .navbar-nav > .nav-item.active > .nav-link,
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link:hover {
+    color: var(--ms-primary) !important;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.btn-primary {
+    background: var(--ms-primary) !important;
+    border-color: var(--ms-primary) !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover {
+    background: #D95F00 !important;
+    border-color: #D95F00 !important;
+}
+
+.btn-white {
+    background: #fff !important;
+    color: var(--ms-dark) !important;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.about-hero {
+    min-height: 600px;
+    background-image: url('images/bg_1.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.about-hero .overlay {
+    background: rgba(0,0,0,0.50);
+}
+
+.about-hero .slider-text {
+    min-height: 600px;
+}
+
+.about-hero h1 {
+    color: #fff !important;
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.about-hero p {
+    color: #fff !important;
+    font-size: 18px;
+}
+
+/* =====================================
+   ABOUT INTRODUCTION
+===================================== */
+
+.about-intro {
+    padding: 90px 0;
+}
+
+.about-intro p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--ms-text);
+}
+
+.about-image {
+    width: 100%;
+    min-height: 420px;
+    background-image: url('images/site2.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+}
+
+/* =====================================
+   EXPERIENCE CARDS
+===================================== */
+
+.experience-card {
+    background: #fff;
+    padding: 30px 22px;
+    border: 1px solid var(--ms-border);
+    border-bottom: 3px solid var(--ms-primary);
+    border-radius: 5px;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.experience-card h3 {
+    font-size: 21px;
+    color: var(--ms-dark);
+    margin-bottom: 12px;
+}
+
+.experience-card p {
+    color: var(--ms-text);
+    margin-bottom: 0;
+}
+
+/* =====================================
+   WHY CHOOSE US
+===================================== */
+
+.why-card {
+    padding: 28px 20px;
+    background: var(--ms-light);
+    border-radius: 5px;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.why-card:hover {
+    background: #FFE5CC;
+    transform: translateY(-5px);
+}
+
+.why-card .icon {
+    font-size: 38px;
+    color: var(--ms-primary);
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.why-card h3 {
+    font-size: 19px;
+    color: var(--ms-dark);
+}
+
+.why-card p {
+    color: var(--ms-text);
+}
+
+/* =====================================
+   DIRECTOR SECTION
+===================================== */
+
+.leader-section {
+    padding: 80px 0;
+    background: var(--ms-light);
+}
+
+.leader-image {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 5px;
+}
+
+.leader-content {
+    padding: 25px;
+}
+
+.leader-content h2,
+.leader-content h3 {
+    color: var(--ms-dark);
+}
+
+.leader-content h3 {
+    font-size: 25px;
+}
+
+.leader-content p {
+    color: var(--ms-text);
+    line-height: 1.8;
+}
+
+.leader-content .designation {
+    color: var(--ms-primary);
+    font-weight: 700;
+}
+
+/* =====================================
+   PROJECT CARDS
+===================================== */
+
+.property-wrap {
+    background: #fff;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+.property-wrap:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+.property-wrap .img {
+    width: 100% !important;
+    height: 280px !important;
+    display: block;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.property-wrap .text {
+    padding: 20px;
+}
+
+.property-wrap h3 a {
+    color: var(--ms-dark);
+}
+
+.property-wrap h3 a:hover {
+    color: var(--ms-primary);
+}
+
+.property-wrap .location {
+    color: var(--ms-text);
+}
+
+.property-wrap .btn-custom {
+    color: var(--ms-primary);
+}
+
+/* =====================================
+   CLOSING CTA
+===================================== */
+
+.about-cta {
+    background-image: url('images/site1.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding: 90px 0;
+}
+
+.about-cta .overlay {
+    background: rgba(0,0,0,0.60);
+}
+
+.about-cta h2,
+.about-cta p {
+    color: #fff !important;
+}
+
+/* =====================================
+   FOOTER - SAME AS INDEX
+===================================== */
+
+.ftco-footer {
+    background: #222222 !important;
+    padding: 80px 0 30px;
+}
+
+.ftco-footer h2 {
+    color: #fff !important;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.ftco-footer p,
+.ftco-footer li,
+.ftco-footer .text {
+    color: #bbb !important;
+    line-height: 1.8;
+}
+
+.ftco-footer a {
+    color: #bbb;
+}
+
+.ftco-footer a:hover {
+    color: var(--ms-primary) !important;
+}
+
+.ftco-footer-social li a {
+    background: var(--ms-primary);
+    color: #fff !important;
+}
+
+.ftco-footer .icon {
+    color: var(--ms-primary);
+}
+
+.ftco-footer .copyright {
+    border-top: 1px solid #444;
+    padding-top: 25px;
+    margin-top: 20px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 991px) {
+
+    .ftco-navbar-light {
+        background: #fff !important;
+    }
+
+    .ftco-navbar-light .navbar-brand {
+        color: var(--ms-dark) !important;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .about-hero,
+    .about-hero .slider-text {
+        min-height: 480px;
+    }
+
+    .about-hero h1 {
+        font-size: 34px;
+    }
+
+    .about-hero p {
+        font-size: 16px;
+    }
+
+    .about-intro {
+        padding: 60px 0;
+    }
+
+    .about-image {
+        min-height: 300px;
+        margin-bottom: 25px;
+    }
+
+    .leader-image {
+        height: 300px;
+    }
+
+    .leader-content {
+        padding: 20px 0;
+    }
+
+    .property-wrap .img {
+        height: 230px !important;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =====================================
+     NAVBAR
+===================================== -->
+
+<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">
+MS Real Estate Builders &amp; Developers
+</a>
+
+<button class="navbar-toggler" type="button" data-toggle="collapse"
+data-target="#ftco-nav" aria-controls="ftco-nav"
+aria-expanded="false" aria-label="Toggle navigation">
+
+<span class="oi oi-menu"></span> Menu
+
+</button>
+
+<div class="collapse navbar-collapse" id="ftco-nav">
+
+<ul class="navbar-nav ml-auto">
+
+<li class="nav-item">
+<a href="index.html" class="nav-link">Home</a>
+</li>
+
+<li class="nav-item active">
+<a href="about.html" class="nav-link">About</a>
+</li>
+
+<li class="nav-item">
+<a href="services.html" class="nav-link">Services</a>
+</li>
+
+<li class="nav-item">
+<a href="properties.html" class="nav-link">Properties</a>
+</li>
+
+<li class="nav-item">
+<a href="contact.html" class="nav-link">Contact</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
 
 
-	          </div>
-					</div>
-				</div>
-			</div>
-		</section>
+<!-- =====================================
+     HERO SECTION
+===================================== -->
 
-		<section class="ftco-counter img" id="section-counter">
-    	<div class="container">
-    		<div class="row">
-          <div class="col-md-6 col-lg-3 justify-content-center counter-wrap ftco-animate">
-            <div class="block-18 py-4 mb-4">
-              <div class="text text-border d-flex align-items-center">
-                <strong class="number" data-number="305">0</strong>
-                <span>Area <br>Population</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 justify-content-center counter-wrap ftco-animate">
-            <div class="block-18 py-4 mb-4">
-              <div class="text text-border d-flex align-items-center">
-                <strong class="number" data-number="1090">0</strong>
-                <span>Total <br>Properties</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 justify-content-center counter-wrap ftco-animate">
-            <div class="block-18 py-4 mb-4">
-              <div class="text text-border d-flex align-items-center">
-                <strong class="number" data-number="209">0</strong>
-                <span>Average <br>House</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 justify-content-center counter-wrap ftco-animate">
-            <div class="block-18 py-4 mb-4">
-              <div class="text d-flex align-items-center">
-                <strong class="number" data-number="67">0</strong>
-                <span>Total <br>Branches</span>
-              </div>
-            </div>
-          </div>
-        </div>
-    	</div>
-    </section>
+<div class="hero-wrap ftco-degree-bg about-hero"
+data-stellar-background-ratio="0.5">
 
-    <section class="ftco-section testimony-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5">
-          <div class="col-md-7 text-center heading-section ftco-animate">
-          	<span class="subheading">Testimonial</span>
-            <h2 class="mb-3">Happy Clients</h2>
-          </div>
-        </div>
-        <div class="row ftco-animate">
-          <div class="col-md-12">
-            <div class="carousel-testimony owl-carousel ftco-owl">
-              <div class="item">
-                <div class="testimony-wrap py-4">
-                  <div class="text">
-                    <p class="mb-4">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
-                    <div class="d-flex align-items-center">
-                    	<div class="user-img" style="background-image: url(images/person_1.jpg)"></div>
-                    	<div class="pl-3">
-		                    <p class="name">Roger Scott</p>
-		                    <span class="position">Marketing Manager</span>
-		                  </div>
-	                  </div>
-                  </div>
-                </div>
-              </div>
-              <div class="item">
-                <div class="testimony-wrap py-4">
-                  <div class="text">
-                    <p class="mb-4">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
-                    <div class="d-flex align-items-center">
-                    	<div class="user-img" style="background-image: url(images/person_2.jpg)"></div>
-                    	<div class="pl-3">
-		                    <p class="name">Roger Scott</p>
-		                    <span class="position">Marketing Manager</span>
-		                  </div>
-	                  </div>
-                  </div>
-                </div>
-              </div>
-              <div class="item">
-                <div class="testimony-wrap py-4">
-                  <div class="text">
-                    <p class="mb-4">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
-                    <div class="d-flex align-items-center">
-                    	<div class="user-img" style="background-image: url(images/person_3.jpg)"></div>
-                    	<div class="pl-3">
-		                    <p class="name">Roger Scott</p>
-		                    <span class="position">Marketing Manager</span>
-		                  </div>
-	                  </div>
-                  </div>
-                </div>
-              </div>
-              <div class="item">
-                <div class="testimony-wrap py-4">
-                  <div class="text">
-                    <p class="mb-4">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
-                    <div class="d-flex align-items-center">
-                    	<div class="user-img" style="background-image: url(images/person_1.jpg)"></div>
-                    	<div class="pl-3">
-		                    <p class="name">Roger Scott</p>
-		                    <span class="position">Marketing Manager</span>
-		                  </div>
-	                  </div>
-                  </div>
-                </div>
-              </div>
-              <div class="item">
-                <div class="testimony-wrap py-4">
-                  <div class="text">
-                    <p class="mb-4">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
-                    <div class="d-flex align-items-center">
-                    	<div class="user-img" style="background-image: url(images/person_2.jpg)"></div>
-                    	<div class="pl-3">
-		                    <p class="name">Roger Scott</p>
-		                    <span class="position">Marketing Manager</span>
-		                  </div>
-	                  </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+<div class="overlay"></div>
+
+<div class="container">
+
+<div class="row no-gutters slider-text justify-content-center align-items-center">
+
+<div class="col-lg-9 col-md-10 ftco-animate d-flex align-items-end">
+
+<div class="text text-center">
+
+<h1 class="mb-4">
+Building Trust.<br>
+Creating Legacies.
+</h1>
+
+<p>
+Transforming spaces and creating better communities through transparent and responsible redevelopment.
+</p>
+
+<p class="mt-4">
+
+<a href="#about-intro" class="btn btn-primary py-3 px-4">
+Discover Our Story
+</a>
+
+<a href="contact.html" class="btn btn-white py-3 px-4">
+Contact Us
+</a>
+
+</p>
+
+</div>
+</div>
+</div>
+</div>
+
+<div class="mouse">
+
+<a href="#about-intro" class="mouse-icon">
+
+<div class="mouse-wheel">
+<span class="ion-ios-arrow-round-down"></span>
+</div>
+
+</a>
+
+</div>
+</div>
+
+
+<!-- =====================================
+     ABOUT INTRODUCTION
+===================================== -->
+
+<section class="ftco-section about-intro" id="about-intro">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-md-6 ftco-animate">
+
+<div class="about-image"></div>
+
+</div>
+
+<div class="col-md-6 heading-section ftco-animate">
+
+<span class="subheading">About MS Real Estate</span>
+
+<h2 class="mb-4">
+A Fresh Approach, Built on Experience
+</h2>
+
+<p>
+MS Real Estate Builders and Developers Private Limited was established in 2026 to bring together a founder's deep redevelopment experience and a fresh, transparent approach to building.
+</p>
+
+<p>
+Led by Director Manish Rach, we are focused on redevelopment projects across Mumbai's western suburbs. We believe in quality construction, legal clarity, transparent communication and commitments kept at every stage.
+</p>
+
+<p>
+Our aim is to create long-term value for societies, landowners and homebuyers while building relationships based on trust.
+</p>
+
+<a href="contact.html" class="btn btn-primary py-3 px-4 mt-3">
+Get in Touch
+</a>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- =====================================
+     OUR EXPERIENCE
+===================================== -->
+
+<section class="ftco-section bg-light">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-md-10 heading-section text-center ftco-animate mb-5">
+
+<span class="subheading">Our Experience</span>
+
+<h2 class="mb-3">
+Experience That Builds Confidence
+</h2>
+
+<p>
+Our leadership brings valuable redevelopment experience through associated entities and projects across Mumbai.
+</p>
+
+</div>
+</div>
+
+<div class="row">
+
+<div class="col-md-6 mb-4 ftco-animate">
+
+<div class="experience-card text-center">
+
+<h3>Completed Projects</h3>
+
+<p>
+Andheri West, Chembur and Mira Road
+</p>
+
+</div>
+</div>
+
+<div class="col-md-6 mb-4 ftco-animate">
+
+<div class="experience-card text-center">
+
+<h3>Ongoing Projects</h3>
+
+<p>
+Kandivali West, Malad West and Borivali East
+</p>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- =====================================
+     WHY CHOOSE US
+===================================== -->
+
+<section class="ftco-section">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-md-10 heading-section text-center ftco-animate mb-5">
+
+<span class="subheading">Why Choose Us</span>
+
+<h2 class="mb-3">
+A Reliable Partner for Redevelopment
+</h2>
+
+<p>
+We focus on delivering a transparent and dependable redevelopment experience.
+</p>
+
+</div>
+</div>
+
+<div class="row">
+
+<div class="col-md-6 col-lg-3 mb-4 ftco-animate">
+
+<div class="why-card text-center">
+
+<span class="icon flaticon-house"></span>
+
+<h3>Redevelopment Expertise</h3>
+
+<p>
+Hands-on experience with society and SRA projects.
+</p>
+
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3 mb-4 ftco-animate">
+
+<div class="why-card text-center">
+
+<span class="icon ion-ios-checkmark-circle-outline"></span>
+
+<h3>Transparency</h3>
+
+<p>
+Clear titles, proper approvals and RERA compliance.
+</p>
+
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3 mb-4 ftco-animate">
+
+<div class="why-card text-center">
+
+<span class="icon ion-ios-construct"></span>
+
+<h3>Quality &amp; Timelines</h3>
+
+<p>
+Disciplined execution and honest communication.
+</p>
+
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3 mb-4 ftco-animate">
+
+<div class="why-card text-center">
+
+<span class="icon ion-ios-location"></span>
+
+<h3>Western Suburbs Focus</h3>
+
+<p>
+Local knowledge of micro-markets and approvals.
+</p>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- =====================================
+     DIRECTOR SECTION
+===================================== -->
+
+<section class="leader-section">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-md-5 ftco-animate">
+
+<img src="images/manish-rach.jpg"
+alt="Director Manish Rach"
+class="leader-image">
+
+</div>
+
+<div class="col-md-7 ftco-animate">
+
+<div class="leader-content">
+
+<span class="subheading">Our Leadership</span>
+
+<h2 class="mb-3">
+Leadership with Vision and Experience
+</h2>
+
+<h3>Manish Rach</h3>
+
+<p class="designation">
+Director – MS Real Estate Builders &amp; Developers
+</p>
+
+<p>
+With a focus on redevelopment and the changing needs of Mumbai's communities, our leadership is committed to building with responsibility, transparency and trust.
+</p>
+
+<p>
+Our vision is to create meaningful developments that benefit societies, landowners and future homeowners.
+</p>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- =====================================
+     PROJECT EXPERIENCE
+===================================== -->
+
+<section class="ftco-section goto-here">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-md-12 heading-section text-center ftco-animate mb-5">
+
+<span class="subheading">Our Project Experience</span>
+
+<h2 class="mb-2">
+Projects Across Mumbai
+</h2>
+
+<p>
+Explore some of the projects associated with our experience.
+</p>
+
+</div>
+</div>
+
+<div class="row">
+
+<!-- ATUL TOWER -->
+
+<div class="col-md-4">
+
+<div class="property-wrap ftco-animate">
+
+<a href="https://www.squareyards.com/mumbai-residential-property/atul-tower-chs/62658/project"
+class="img"
+style="background-image: url('images/ATUL.png');">
+</a>
+
+<div class="text">
+
+<h3>
+<a href="https://www.squareyards.com/mumbai-residential-property/atul-tower-chs/62658/project">
+ATUL Tower
+</a>
+</h3>
+
+<span class="location">Kandivali</span>
+
+<a href="https://www.squareyards.com/mumbai-residential-property/atul-tower-chs/62658/project"
+class="d-flex align-items-center justify-content-center btn-custom">
+
+<span class="ion-ios-link"></span>
+
+</a>
+
+</div>
+</div>
+</div>
+
+
+<!-- TALPADE -->
+
+<div class="col-md-4">
+
+<div class="property-wrap ftco-animate">
+
+<a href="#" class="img"
+style="background-image: url('images/TALPADE.png');">
+</a>
+
+<div class="text">
+
+<h3><a href="#">TALPADE, M.G. ROAD</a></h3>
+
+<span class="location">Kandivali (West)</span>
+
+</div>
+</div>
+</div>
+
+
+<!-- NIRVANA -->
+
+<div class="col-md-4">
+
+<div class="property-wrap ftco-animate">
+
+<a href="#" class="img"
+style="background-image: url('images/NIRVANA.png');">
+</a>
+
+<div class="text">
+
+<h3><a href="#">NIRVANA</a></h3>
+
+<span class="location">Kanjurmarg (East)</span>
+
+</div>
+</div>
+</div>
+
+
+<!-- UMIYA OASIS -->
+
+<div class="col-md-4">
+
+<div class="property-wrap ftco-animate">
+
+<a href="#" class="img"
+style="background-image: url('images/UMIYA_OASIS.png');">
+</a>
+
+<div class="text">
+
+<h3><a href="#">UMIYA OASIS</a></h3>
+
+<span class="location">Mira Road (East)</span>
+
+</div>
+</div>
+</div>
+
+
+<!-- VERBENA -->
+
+<div class="col-md-4">
+
+<div class="property-wrap ftco-animate">
+
+<a href="#" class="img"
+style="background-image: url('images/VERBENA.png');">
+</a>
+
+<div class="text">
+
+<h3><a href="#">VERBENA</a></h3>
+
+<span class="location">Bhandup (West)</span>
+
+</div>
+</div>
+</div>
+
+
+<!-- LAXMINARAYAN -->
+
+<div class="col-md-4">
+
+<div class="property-wrap ftco-animate">
+
+<a href="#" class="img"
+style="background-image: url('images/LAXMINARAYAN.png');">
+</a>
+
+<div class="text">
+
+<h3><a href="#">LAXMINARAYAN</a></h3>
+
+<span class="location">Bhandup (West)</span>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- =====================================
+     CLOSING CTA
+===================================== -->
+
+<section class="about-cta">
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-md-9 text-center heading-section heading-section-white ftco-animate">
+
+<h2 class="mb-3">
+Own a Society or Land Parcel in Mumbai?
+</h2>
+
+<p>
+Let's discuss how we can work together on your redevelopment project.
+</p>
+
+<p>
+
+<a href="contact.html" class="btn btn-primary py-3 px-4">
+Partner With Us
+</a>
+
+</p>
+
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
 
 <footer class="ftco-footer ftco-section">
-  <div class="container">
+
+<div class="container">
+
 <div class="row mb-5">
-  <div class="col-md">
-<div class="ftco-footer-widget mb-4">
-  <h2 class="ftco-heading-2">MS Real Estate Expert</h2>
-  <p>We specialize in transforming old buildings into modern landmarks. With a focus on transparency, quality construction, and timely delivery, we help societies achieve successful redevelopment and a better future.</p>
-  <ul class="ftco-footer-social list-unstyled mt-5">
-<li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
-<li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
-<li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
-  </ul>
-</div>
-  </div>
 
-  <div class="col-md">
- <div class="ftco-footer-widget mb-4">
-  <h2 class="ftco-heading-2">Company</h2>
-  <ul class="list-unstyled">
-<li><a href="#"><span class="icon-long-arrow-right mr-2"></span>About Us</a></li>
-<li><a href="#"><span class="icon-long-arrow-right mr-2"></span>Press</a></li>
-<li><a href="#"><span class="icon-long-arrow-right mr-2"></span>Contact</a></li>
-<li><a href="#"><span class="icon-long-arrow-right mr-2"></span>Careers</a></li>
-  </ul>
-</div>
-  </div>
-  <div class="col-md">
+
+<!-- COMPANY INFORMATION -->
+
+<div class="col-md-5">
+
 <div class="ftco-footer-widget mb-4">
-<h2 class="ftco-heading-2">Have a Questions?</h2>
+
+<h2 class="ftco-heading-2">
+MS Real Estate Builders &amp; Developers
+</h2>
+
+<p>
+MS Real Estate Builders and Developers Private Limited was established in 2026 to bring together a founder's deep redevelopment experience and a fresh, transparent approach to building. Led by Director Manish Rach, we are launching our own projects across Mumbai's western suburbs, with quality, legal clarity and commitments kept at the core.
+</p>
+
+<ul class="ftco-footer-social list-unstyled mt-4">
+
+<li class="ftco-animate">
+<a href="#" aria-label="Twitter">
+<span class="icon-twitter"></span>
+</a>
+</li>
+
+<li class="ftco-animate">
+<a href="#" aria-label="Facebook">
+<span class="icon-facebook"></span>
+</a>
+</li>
+
+<li class="ftco-animate">
+<a href="#" aria-label="Instagram">
+<span class="icon-instagram"></span>
+</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+
+
+<!-- COMPANY LINKS -->
+
+<div class="col-md-3">
+
+<div class="ftco-footer-widget mb-4">
+
+<h2 class="ftco-heading-2">Company</h2>
+
+<ul class="list-unstyled">
+
+<li>
+<a href="index.html">
+<span class="icon-long-arrow-right mr-2"></span>Home
+</a>
+</li>
+
+<li>
+<a href="about.html">
+<span class="icon-long-arrow-right mr-2"></span>About Us
+</a>
+</li>
+
+<li>
+<a href="services.html">
+<span class="icon-long-arrow-right mr-2"></span>Services
+</a>
+</li>
+
+<li>
+<a href="properties.html">
+<span class="icon-long-arrow-right mr-2"></span>Properties
+</a>
+</li>
+
+<li>
+<a href="contact.html">
+<span class="icon-long-arrow-right mr-2"></span>Contact
+</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+
+
+<!-- CONTACT DETAILS -->
+
+<div class="col-md-4">
+
+<div class="ftco-footer-widget mb-4">
+
+<h2 class="ftco-heading-2">Have Questions?</h2>
+
 <div class="block-23 mb-3">
+
 <ul>
-<li><span class="icon icon-map-marker"></span><span class="text">Mohan PalaceMadhur society, Gautam Nagar, Borivali West, Mumbai, Maharashtra 400092</span></li>
-<li><a href="#"><span class="icon icon-phone"></span><span class="text">+91 88500 68183 </span></a></li>
 
-<li><a href="#"><span class="icon icon-phone"></span><span class="text">+91 86523 69299 </span></a></li>
+<li>
 
+<span class="icon icon-map-marker"></span>
 
-<li><a href="#"><span class="icon icon-envelope pr-4"></span><span class="text">info@skylinegroupind.com</span></a></li>
+<span class="text">
+Mohan Palace Flat No. 103 TPS Road, Opp. Veer Savarkar Udyan, Borivali West, Mumbai, Maharashtra 400092
+</span>
+
+</li>
+
+<li>
+
+<a href="tel:+918850068183">
+
+<span class="icon icon-phone"></span>
+
+<span class="text">+91 88500 68183</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="tel:+918652369299">
+
+<span class="icon icon-phone"></span>
+
+<span class="text">+91 86523 69299</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="mailto:info@skylinegroupind.com">
+
+<span class="icon icon-envelope pr-4"></span>
+
+<span class="text">info@skylinegroupind.com</span>
+
+</a>
+
+</li>
+
 </ul>
 </div>
-</div>
-  </div>
-</div>
-<div class="row">
-  <div class="col-md-12 text-center">
 
-<p><!-- Link back to MS Real Estate Expert can't be removed. Template is licensed under CC BY 3.0. -->
-  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All Rights Reserved.<i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://Mississippi Real Estate Expert.com" target="_blank">MS Real Estate Expert</a>
-  <!-- Link back to MS Real Estate Expert can't be removed. Template is licensed under CC BY 3.0. --></p>
-  </div>
 </div>
-  </div>
+</div>
+
+</div>
+
+
+<!-- COPYRIGHT -->
+
+<div class="row">
+
+<div class="col-md-12 text-center copyright">
+
+<p>
+
+Copyright &copy;
+<script>
+document.write(new Date().getFullYear());
+</script>
+
+All Rights Reserved.
+
+by
+
+<a href="index.html">
+MS Real Estate Builders &amp; Developers
+</a>
+
+</p>
+
+</div>
+</div>
+
+</div>
 </footer>
 
-  
 
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+<!-- =====================================
+     LOADER
+===================================== -->
+
+<div id="ftco-loader" class="show fullscreen">
+
+<svg class="circular" width="48px" height="48px">
+
+<circle class="path-bg"
+cx="24" cy="24" r="22"
+fill="none" stroke-width="4"
+stroke="#eeeeee"/>
+
+<circle class="path"
+cx="24" cy="24" r="22"
+fill="none" stroke-width="4"
+stroke-miterlimit="10"
+stroke="#F96D00"/>
+
+</svg>
+
+</div>
 
 
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/bootstrap-datepicker.js"></script>
-  <script src="js/jquery.timepicker.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
-  <script src="js/google-map.js"></script>
-  <script src="js/main.js"></script>
+<!-- =====================================
+     SCRIPTS
+===================================== -->
 
-  </body>
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery-migrate-3.0.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/jquery.waypoints.min.js"></script>
+<script src="js/jquery.stellar.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/jquery.magnific-popup.min.js"></script>
+<script src="js/aos.js"></script>
+<script src="js/jquery.animateNumber.min.js"></script>
+<script src="js/bootstrap-datepicker.js"></script>
+<script src="js/jquery.timepicker.min.js"></script>
+<script src="js/scrollax.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
 </html>
